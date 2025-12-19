@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**pdrakestraw/pdrakestraw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What's Up! ✌️
 
-Here are some ideas to get you started:
+I'm Paul, a student who is passionate about Cybersecurity, Computer Engineering, and anything tech related. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 I love learning **new** things and I try to build and ship any idea that comes to mind. I love making robots and integrated home systems 
+
+⚙️ I specialize in **React, Node.js, Python, and C++** 
+
+🦾 I am proficient in **CAD Applications (Solidworks, Fusion 360)**
+
+💻 Currently working on my personal website and a community based photo sharing app called **World Community**
+
+🤖 I'm in the UNC Charlotte Combat Robotic's club and the team lead for the **A1 Penetrator**, the first viable Ant Weight drill bot
+
+When I'm not coding or studying, I enjoy **skiing, hiking, running, coffee brewing, and 3D printing useless things**
