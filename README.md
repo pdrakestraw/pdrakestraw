@@ -11,6 +11,6 @@ I'm Paul, a student who is passionate about Cybersecurity, Computer Engineering,
 
 💻 Currently working on my personal website and a community based photo sharing app called **World Community**
 
-🤖 I'm in the UNC Charlotte Combat Robotic's club and the team lead for the **A1 Penetrator**, the first viable Ant Weight drill bot
+🤖 I'm in the UNC Charlotte Combat Robotic's club and the team lead for the **A1 Penetrator**, the first viable Ant Weight drill bot in the southeast region
 
 When I'm not coding or studying, I enjoy **skiing, hiking, running, coffee brewing, and 3D printing useless things**
