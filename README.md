@@ -11,5 +11,5 @@ I'm Paul, a student who is passionate about Cybersecurity, Computer Engineering,
 
 💻 Currently working on my personal website and an intern at MyState MLS 
 
-When I'm not coding or studying, I enjoy **skiing, hiking, running, coffee brewing, and 3D printing useless things**
+When I'm not coding or studying, I enjoy **skiing, hiking, running, coffee brewing, and climbing**
 
